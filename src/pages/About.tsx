@@ -3,7 +3,7 @@ import { Target, Eye, Award, Users } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import ceoPortrait from "@/assets/Darlington-Koranteng-Antwi-Deway-Express.webp";
+import ceoPortrait from "@/assets/ceo.jpg";
 
 const About = () => {
   const fadeUpVariants = {

@@ -232,7 +232,7 @@ const Home = () => {
 <section className="py-12 bg-secondary/30 border-y border-border/50">
   <div className="container-wide mx-auto px-4 sm:px-6 lg:px-8">
     <p className="text-center text-xs font-semibold text-muted-foreground mb-6 uppercase tracking-widest">
-      Trusted By
+      Our Partners
     </p>
 
     {/* Partner Logos Array */}
